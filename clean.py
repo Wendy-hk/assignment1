@@ -38,7 +38,6 @@ def main():
     cleaned_df.to_csv(args.output, index=False)
 
     # Optional: print summary
-    print(f"Cleaned data saved to {args.output}")
     print(f"Final shape: {cleaned_df.shape}")
 
 if __name__ == "__main__":
